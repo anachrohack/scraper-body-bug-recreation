@@ -1,0 +1,7 @@
+[package]
+name = "parse-test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+scraper = { default-features = false, version = "0.24" }
